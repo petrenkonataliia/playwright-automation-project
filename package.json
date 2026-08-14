@@ -1,0 +1,26 @@
+{
+  "name": "playwright-automation-project",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/petrenkonataliia/playwright-automation-project.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/petrenkonataliia/playwright-automation-project/issues"
+  },
+  "homepage": "https://github.com/petrenkonataliia/playwright-automation-project#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.62.1",
+    "@types/node": "^26.2.0"
+  },
+  "dependencies": {
+    "typescript": "^7.0.2"
+  }
+}
