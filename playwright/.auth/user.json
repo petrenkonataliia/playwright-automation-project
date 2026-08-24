@@ -1,0 +1,89 @@
+{
+  "cookies": [
+    {
+      "name": "__Secure-YNID",
+      "value": "21.YT=o2Cp7K14_9Zxc5pDEngWN_rwgqM5csvDomJcv0mBscBE1j9T30MoQT-zKt2S2kLlMenFsCIy9_vr8iL8gN1xZPbl3VfsccPGJqVxx-qOFAeGzOg2_2jeybJWM47-JlPqqIJN49KBCT2fRlLQCU5LT0fq_TM8pvT4j0McB9CITIXuLpOrE-AVc0gft2VY__hbvENi9qWx9nXlIDDwn9nR5Z163QCSr9Xwi3zNF7bMAHluWlIC7tUgNF4XUU43e87yhYDE_oKkTrG1VsUQpBXoilC2dtbNg8wMcdPebaf1fiZO9WAiiEV26X6iNJk4Q1XeU6ramd2k84he0QoncHcP2A",
+      "domain": ".youtube.com",
+      "path": "/",
+      "expires": 1803130428.134699,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None",
+      "partitionKey": "https://forstudy.space",
+      "_crHasCrossSiteAncestor": true
+    },
+    {
+      "name": "YSC",
+      "value": "v5We1o9kplo",
+      "domain": ".youtube.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None",
+      "partitionKey": "https://forstudy.space",
+      "_crHasCrossSiteAncestor": true
+    },
+    {
+      "name": "VISITOR_INFO1_LIVE",
+      "value": "IlMX8-b8t_w",
+      "domain": ".youtube.com",
+      "path": "/",
+      "expires": 1803130428.135444,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None",
+      "partitionKey": "https://forstudy.space",
+      "_crHasCrossSiteAncestor": true
+    },
+    {
+      "name": "VISITOR_PRIVACY_METADATA",
+      "value": "CgJQTBIiEh4SHAsMDg8QERITFBUWFxgZGhscHR4fICEiIyQlJicgXg%3D%3D",
+      "domain": ".youtube.com",
+      "path": "/",
+      "expires": 1803130428.135466,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None",
+      "partitionKey": "https://forstudy.space",
+      "_crHasCrossSiteAncestor": true
+    },
+    {
+      "name": "__Secure-ROLLOUT_TOKEN",
+      "value": "CIDomejwprWn3wEQ65rZybC5lgMY65rZybC5lgM%3D",
+      "domain": ".youtube.com",
+      "path": "/",
+      "expires": 1803130428.135519,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None",
+      "partitionKey": "https://forstudy.space",
+      "_crHasCrossSiteAncestor": true
+    },
+    {
+      "name": "sid",
+      "value": "s%3AfXV3VfxyXudiBOWGBiF_tOUetNDKovXs.NQVipxciWlCAlMCRlIXkN%2FZCX4QlTyM1pyI5pPYQR0k",
+      "domain": ".forstudy.space",
+      "path": "/",
+      "expires": 1787664831.993005,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    }
+  ],
+  "origins": [
+    {
+      "origin": "https://www.youtube.com",
+      "localStorage": [
+        {
+          "name": "ytidb::LAST_RESULT_ENTRY_KEY",
+          "value": "{\"data\":{\"hasSucceededOnce\":true},\"expiration\":1790170431224,\"creation\":1787578431224}"
+        },
+        {
+          "name": "yt-icons-last-purged",
+          "value": "1780234429281"
+        }
+      ]
+    }
+  ]
+}
